@@ -1,0 +1,9 @@
+[submodule "components/aphostd"]
+	path = components/aphostd
+	url = https://github.com/lockedoutrockout/aphostd.git
+[submodule "components/dhcpserverd"]
+	path = components/dhcpserverd
+	url = https://github.com/lockedoutrockout/dhcpserverd.git
+[submodule "components/dnsserverd"]
+	path = components/dnsserverd
+	url = https://github.com/lockedoutrockout/dnsserverd.git
