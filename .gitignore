@@ -1,0 +1,9 @@
+# Project
+TODO.txt
+test/
+docs/
+
+# Python
+*.pyc
+__pycache__/
+
